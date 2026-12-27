@@ -1,0 +1,21 @@
+{
+ "source": "dataset/geneval/train10k_metadata.jsonl",
+ "source_sha256": "d06921d5423f7d5100887675172ef87ab3578166ae0aaccd362080ca3879db56",
+ "out": "dataset/geneval/train15k_count25_colorattr20_metadata.jsonl",
+ "out_sha256": "69f17a7346b474c56ecaeb4fcfbc697ec49324742299686256dff9ec67ad72f3",
+ "rows": 15000,
+ "targets": {
+  "counting": 0.2462,
+  "colors": 0.113333,
+  "color_attr": 0.196667
+ },
+ "distinct_prompts": {
+  "color_attr": 2497,
+  "position": 5824,
+  "colors": 686,
+  "two_object": 833,
+  "counting": 160,
+  "single_object": 0
+ },
+ "note": "Added rows are repeats of existing prompts; the corpus contains no further counting or colors prompts. single_object has none at all and cannot be raised."
+}

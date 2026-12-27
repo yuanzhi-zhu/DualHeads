@@ -1,0 +1,3 @@
+{"model_backend": "zimage", "reward_fn": {"hpsv3": 1.0}, "reward_batch_size": 1, "hpsv3_cpu_offload": true,
+ "reward_weight": 25.0, "pool_r_min": -1e9, "local_batch_size": 6, "micro_batch": 1, "save_images_per_group": 24,
+ "max_steps": 120}

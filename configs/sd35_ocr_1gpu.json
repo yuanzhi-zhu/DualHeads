@@ -1,0 +1,2 @@
+{"group": 8, "batches_per_epoch": 8, "reward_fn": {"ocr": 1.0}, "reward_weight": 25.0, "gan_weight": 1.0,
+ "pool_r_min": 0.6, "max_steps": 8000, "save_freq": 500, "ema_save_every": 500}

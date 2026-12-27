@@ -1,0 +1,2 @@
+{"reward_fn": {"geneval": 1.0}, "reward_batch_size": 1, "reward_weight": 50.0, "pool_r_min": 0.5,
+ "max_steps": 4920}

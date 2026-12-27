@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+# run outputs, downloaded assets and data built by tools/
+runs
+checkpoints
+samples
+data
+reward_ckpts
+wandb
+*.out

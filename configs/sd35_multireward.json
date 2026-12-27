@@ -1,0 +1,2 @@
+{"reward_fn": {"pickscore": 1.0, "clipscore": 1.0, "hpsv2": 1.0}, "reward_batch_size": 1,
+ "reward_weight": 50.0, "reward_adv_clip": 0.5, "max_steps": 1840}
